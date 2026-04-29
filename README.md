@@ -1,2 +1,2 @@
-# jsblog
-This is a personal blog where I can publish articles or use it as a personal website.
+# Loadout
+Contains 6 AI tools that solve different problems. Each tool has a unique prompt that can be used to generate content, answer questions, or perform tasks. The prompts are designed to be easy to use and can be customized to fit your needs.
